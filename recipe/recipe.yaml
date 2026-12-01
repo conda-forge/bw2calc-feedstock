@@ -1,5 +1,5 @@
 context:
-  version: "4.0.0"
+  version: "4.2.0"
 
 package:
   name: bw2calc
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bw2calc/bw2calc-${{ version }}.tar.gz
-  sha256: 5dbfaaeaa6214d344fe1159a7d2ace406b1dfb68177965b636c593f9c206edf3
+  sha256: a49d741aa9e7b3ab9f8d482e53e17db925a5688e431d3e791087a7924c10cca2
 
 build:
   script: python -m pip install . -vv
@@ -27,15 +27,15 @@ requirements:
     - pip
     - setuptools >=68.0
   run:
-    - bw_processing >=1.6
+    - bw_processing >=2.0
     - fsspec >=2023.3.0
-    - matrix_utils >=0.9
-    - numpy >=1.23.2,<3
-    - pandas >=1.5.0
+    - matrix_utils >=1.0
+    - numpy >=2,<3
+    - pandas >=2.2.2
     - pydantic >=2
     - python
-    - scipy >=1.11
-    - stats_arrays >=0.5.1
+    - scipy >=1.13
+    - stats_arrays >=5.0.1
     - threadpoolctl >=3.0.0
     - xarray >=2023.9.0
     - if: osx and arm64
